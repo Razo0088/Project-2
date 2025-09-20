@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+.vernagir {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 25px;
+    margin: 20px 0;
+}
+
+.span {
+    font-size: 17px;
+}
+
+.unkn {
+    background-color: black;
+    color: white;
+    padding: 2px 5px;
+}
+
+/* Main layout */
+.container {
+    display: flex;
+    gap: 25px;
+    margin: 30px;
+    flex-wrap: wrap;
+}
+
+.box {
+    flex: 1 1 60%;
+    min-width: 300px;
+}
+
+.box1 {
+    flex: 1 1 30%;
+    min-width: 250px;
+}
+
+
+.box2 {
+    width: 100%;
+    box-shadow: 6px 6px 10px 6px rgba(0,0,0,0.3);
+    margin-bottom: 20px;
+}
+
+.divPopular {
+    height: 70px;
+    width: 100%;
+    background-color: rgb(240, 235, 235);
+}
+
+.divPopular p {
+    padding: 15px;
+    font-size: 22px;
+}
+
+.boxIcon, .boxIcon2, .boxIcon3 {
+    padding: 10px;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+.boxIcon img, .boxIcon2 img, .boxIcon3 img {
+    width: 60px;
+    height: 60px;
+}
+
+.pName {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.boxIcon:hover, .boxIcon2:hover, .boxIcon3:hover {
+    background-color: rgb(164,161,161);
+    transform: scale(1.05);
+    opacity: 0.8;
+}
+
+
+.box3 {
+    width: 100%;
+    box-shadow: 6px 6px 10px 6px rgba(0,0,0,0.3);
+    padding-bottom: 10px;
+}
+
+.divTeg {
+    width: 100%;
+    height: 60px;
+    background-color: rgb(240, 235, 235);
+}
+
+.divTeg p {
+    padding: 15px;
+    font-size: 22px;
+}
+
+.divTravel {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.newYork {
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 16px;
+}
+
+.newYork p {
+    background-color: rgb(240, 235, 235);
+    padding: 3px 6px;
+}
+
+.newYork :nth-child(1) {
+    background-color: black;
+    color: white;
+}
+
+
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        margin: 10px;
+        gap: 15px;
+    }
+    
+    .box, .box1 {
+        width: 100%;
+        max-width: 100%;
+    }
+    
+    .boxIcon, .boxIcon2, .boxIcon3 {
+        flex-direction: row;
+        height: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .vernagir {
+        font-size: 20px;
+    }
+    
+    .boxIcon, .boxIcon2, .boxIcon3 {
+        flex-direction: column;
+        height: auto;
+        gap: 10px;
+    }
+    
+    .newYork {
+        gap: 5px;
+        font-size: 14px;
+    }
+}
+footer {
+    width: 100%;
+    background-color: rgb(106, 104, 104);
+    color: white;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.box5 {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px; 
+}
+
+.divPrevious, .next {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 45px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.divPrevious {
+    width: 100px;
+    background-color: rgb(6,5,5);
+    opacity: 0.3;
+}
+
+.next {
+    width: 90px;
+    background-color: black;
+}
+
+.next:hover, .divPrevious:hover {
+    background-color: rgb(245,245,245);
+    opacity: 0.5;
+    color: black;
+}
+
+.divfot {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 5px; 
+}
